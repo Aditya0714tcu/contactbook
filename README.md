@@ -1,7 +1,7 @@
 # Contact Book
 
 ## Group Members
-
+Adi - Wrote storage.c and storage.h
 
 ## Merge Conflicts
 
