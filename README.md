@@ -1,7 +1,9 @@
 # Contact Book
 
 ## Group Members
-Adi - Wrote storage.c and storage.h
+Adi (Person A) - Wrote storage.c and storage.h
+Ben Strepman (Person B) - wrote display.c and display.h
+
 
 ## Merge Conflicts
 
