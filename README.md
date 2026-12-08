@@ -1,7 +1,7 @@
 # Contact Book
 
 ## Group Members
-
+Ben Strepman (Person B) wrote display.c and display.h
 
 ## Merge Conflicts
 
